@@ -1,0 +1,2 @@
+# Banque de questions
+Pistes à documenter : auteurs de l'hymne, symboles nationaux, départements, rôle de la Cour constitutionnelle, BEAC, droits des agents publics. Chaque question doit pointer vers une fiche validée et expliquer la réponse.
