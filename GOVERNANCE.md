@@ -1,0 +1,2 @@
+# Gouvernance (proposition)
+Équipe éditoriale pluridisciplinaire, décisions documentées, validation des contenus par compétence, gestion transparente des conflits et corrections. Mission citoyenne prioritaire. Modalités de financement et responsabilités à convenir collectivement.
