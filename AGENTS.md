@@ -15,3 +15,5 @@ Lire README.md, STATUS.md, VISION.md, PRD.md, ROADMAP.md, CHARTE.md et docs/ARCH
 Mettre à jour STATUS.md et les documents réellement affectés. Enregistrer les décisions structurantes dans docs/decisions/. Indiquer les tests exécutés, les limites et la prochaine action. Les agents ne doivent pas créer de fichiers de mémoire concurrents : STATUS.md est le point de reprise commun.
 
 Proscrire les tirets cadratins et demi-cadratins dans les textes originaux, sans modifier les sources ni licences. Priorité aux fiches grand public factuelles, hors controverses politiques.
+
+Lire DESIGN.md avant toute intervention UI. Ne pas figer les couleurs avant revue et respecter le viewport de référence.

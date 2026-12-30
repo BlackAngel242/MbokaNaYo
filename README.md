@@ -35,3 +35,5 @@ Découvrir. Comprendre. Transmettre.
 
 ## Premiers contenus
 [Les essentiels du Congo](countries/CG/essentiels/README.md) et [bibliothèque constitutionnelle](countries/CG/constitutions/README.md).
+
+[Design et direction artistique](DESIGN.md)
