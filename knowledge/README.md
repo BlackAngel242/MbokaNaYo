@@ -1,0 +1,2 @@
+# Référentiel
+Chaque fiche : identifiant, domaine, niveau, affirmation, explication, source, URL, page/article, date de publication, date de vérification, statut, validateur, historique et droits. Statuts : brouillon, à vérifier, validé, obsolète. Aucun fait encore validé.
