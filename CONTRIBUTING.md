@@ -1,0 +1,2 @@
+# Contribuer
+Tous profils bienvenus. Proposer une fiche ou correction avec source, référence précise, date et justification. Relecture avant publication. Les contributions originales sont soumises aux licences annoncées selon leur nature ; ne soumettre que des éléments dont on détient les droits nécessaires.
