@@ -1,23 +1,34 @@
-# MbokaNaYo — Connais-tu ton pays ?
+# MbokaNaYo
 
-**Découvrir. Comprendre. Transmettre.**
+Connais-tu ton pays ? MbokaNaYo est un projet d'éducation citoyenne consacré, dans sa première édition, à la République du Congo (Congo-Brazzaville).
 
-Plateforme citoyenne indépendante, éducative et participative, consacrée initialement à la République du Congo. La mission éducative prime sur la rentabilité.
+Le projet vise à rendre accessibles des connaissances utiles sur le pays : son histoire, ses institutions, ses lois, ses territoires, sa culture et ses ressources. Les contenus seront accompagnés de références consultables et proposés sous forme de fiches et de quiz progressifs.
 
-## Domaines
-Civisme, histoire, droit et législation, géographie, institutions et administration locale, biodiversité, économie et finances publiques, enseignement, sciences et innovations, culture et patrimoine, santé et protection sociale.
+## État du projet
 
-## Expérience
-Quiz progressifs en cinq niveaux, bibliothèque juridique vulgarisée, fiches sourcées, recherche, défis WhatsApp, contributions, veille documentaire et mode hors connexion. Accès essentiel sans compte.
+Cadrage documentaire. Aucune application n'est déployée et aucun corpus pédagogique n'est encore validé.
 
-## Principes
-Neutralité politique, traçabilité, validation humaine, distinction entre faits et interprétations, vérification de la vigueur des lois. Aucun contenu non vérifié publié comme fait établi.
+## Participer
 
-## Participation
-Juristes, enseignants, historiens, chercheurs, étudiants, développeurs et citoyens peuvent contribuer même ponctuellement.
+Les contributions documentaires, pédagogiques, juridiques et techniques sont les bienvenues. Une contribution peut se limiter à vérifier une source ou corriger une fiche. Lire [CONTRIBUTING.md](CONTRIBUTING.md) et la [charte éditoriale](CHARTE.md) avant de proposer un changement.
 
-## Licences retenues
-Code : AGPL-3.0 ; contenus originaux : CC BY-SA 4.0 ; identité exclue. Les documents tiers conservent leurs droits propres.
+## Documentation
 
-## État
-Cadrage initial ; aucune question encore validée.
+| Document | Rôle |
+| --- | --- |
+| [Vision](VISION.md) | Mission et périmètre |
+| [PRD](PRD.md) | Exigences produit |
+| [Architecture](docs/ARCHITECTURE.md) | Frontières des modules |
+| [Édition Congo](countries/CG/README.md) | Périmètre national |
+| [Roadmap](ROADMAP.md) | Priorités et critères de passage |
+| [État du projet](STATUS.md) | Travail réalisé et prochaine action |
+| [Décisions](docs/decisions/README.md) | Historique des arbitrages |
+| [Gouvernance](GOVERNANCE.md) | Responsabilités proposées |
+| [Qualité](docs/QUALITY.md) | Critères de revue |
+| [Agents](AGENTS.md) | Reprise du travail par les assistants |
+
+## Licences
+
+Le code est sous [AGPL-3.0-only](LICENSE). Les contenus originaux éligibles sont sous [CC BY-SA 4.0](LICENSE-CONTENT.md). Les documents tiers et l'identité du projet ne sont pas couverts automatiquement.
+
+Découvrir. Comprendre. Transmettre.

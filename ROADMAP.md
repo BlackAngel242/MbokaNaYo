@@ -1,7 +1,14 @@
 # Feuille de route
-1. Référentiel, charte, panel éditorial et 300 questions vérifiées (objectif).
-2. PWA mobile-first, quiz cinq niveaux, bibliothèque et recherche hors ligne.
-3. Veille documentaire, assistant IA sourcé et suivi législatif.
-4. Contributions, défis, partenariats.
-5. Déclinaisons internationales.
-Architecture à arbitrer : GitHub, Netlify/Vercel, Neon/Supabase, Modern Web Guidance.
+
+Les étapes sont des objectifs, pas des livraisons acquises.
+
+| Étape | Travail | Critère de passage |
+| --- | --- | --- |
+| 0 | Cadrage et licences | Documentation cohérente et périmètre défini |
+| 1 | Inventaire CG et modèle documentaire | Sources consultées, droits identifiés, premier lot relu |
+| 2 | Pilote civisme, institutions, territoires | Fiches validées et quiz liés aux sources |
+| 3 | MVP mobile | Recherche, lecture, quiz, panel, accessibilité et tests hors ligne |
+| 4 | Extension des domaines | Relecteurs disponibles, contrôle des versions juridiques |
+| 5 | Veille et contributions | Modération, corrections et suivi des sources opérationnels |
+
+Objectif indicatif : 300 questions vérifiées, sans quota de publication imposé. L'extension internationale dépend du retour d'expérience congolais. Voir STATUS.md pour l'avancement réel.

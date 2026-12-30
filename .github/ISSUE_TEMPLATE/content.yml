@@ -1,0 +1,17 @@
+name: Proposition documentaire
+description: Proposer une source, une fiche ou une correction
+title: "[CG] "
+body:
+  - type: textarea
+    attributes:
+      label: Sujet et utilité citoyenne
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Source, référence précise et date
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Droits, incertitudes et vérifications nécessaires

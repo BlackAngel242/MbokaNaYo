@@ -1,2 +1,15 @@
-# Instructions aux agents IA
-Lire README, VISION, CHARTE, PRD et ROADMAP avant intervention. Ne jamais inventer de source, citation ou disposition juridique. Vérifier les textes primaires, dates et vigueur ; signaler incertitudes et contradictions. Ne jamais publier automatiquement les brouillons. Respecter les licences et la confidentialité. Suivre Modern Web Guidance, tester mobile et hors ligne, documenter les changements, privilégier les livraisons groupées et réversibles. Ne pas modifier la gouvernance ni engager de dépenses sans accord.
+# Instructions de travail
+
+Lire README.md, STATUS.md, VISION.md, PRD.md, ROADMAP.md, CHARTE.md et docs/ARCHITECTURE.md avant toute intervention. Consulter countries/CG/README.md pour le périmètre national et docs/QUALITY.md pour les critères de rejet.
+
+## Règles
+- Inspecter le dépôt et les changements existants avant d'écrire.
+- Ne pas inventer de sources, de résultats de tests, de fonctionnalités ni de validations humaines.
+- Préserver les licences, la séparation noyau/pays et les droits des tiers.
+- Ne pas publier automatiquement un contenu factuel généré par IA.
+- Éviter le code et la documentation redondants ; appliquer Modern Web Guidance aux travaux web.
+- Livrer des changements cohérents, testés et réversibles ; ne jamais forcer une branche.
+- Ne pas engager de dépenses ou modifier les règles de gouvernance sans autorisation.
+
+## Passation
+Mettre à jour STATUS.md et les documents réellement affectés. Enregistrer les décisions structurantes dans docs/decisions/. Indiquer les tests exécutés, les limites et la prochaine action. Les agents ne doivent pas créer de fichiers de mémoire concurrents : STATUS.md est le point de reprise commun.
