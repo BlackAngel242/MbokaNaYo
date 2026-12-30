@@ -1,4 +1,4 @@
-# République du Congo — CG
+# République du Congo: CG
 
 Première et seule édition active au stade du cadrage. Langue initiale : français. Ne pas confondre CG et CD (République démocratique du Congo).
 

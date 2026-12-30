@@ -12,3 +12,5 @@ Les étapes sont des objectifs, pas des livraisons acquises.
 | 5 | Veille et contributions | Modération, corrections et suivi des sources opérationnels |
 
 Objectif indicatif : 300 questions vérifiées, sans quota de publication imposé. L'extension internationale dépend du retour d'expérience congolais. Voir STATUS.md pour l'avancement réel.
+
+Priorité : fiches grand public sur identité, géographie, nature, patrimoine et vie pratique. Bibliothèque constitutionnelle en parallèle, sans analyse partisane.

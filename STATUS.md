@@ -14,3 +14,5 @@ Application, base de données, collecte vérifiée, tests applicatifs, déploiem
 Inventorier les sources primaires du Congo et soumettre un premier lot de fiches de civisme à une relecture humaine. Choisir la pile technique après définition du modèle de données.
 
 Mettre ce fichier à jour à chaque livraison significative, avec liens vers les preuves et blocages. Ne pas déclarer une tâche terminée sans preuve.
+
+Premier lot : cinq fiches sourcées en attente de relecture humaine et catalogue constitutionnel avec liens externes. Archivage des originaux à faire.

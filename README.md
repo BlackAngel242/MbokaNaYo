@@ -32,3 +32,6 @@ Les contributions documentaires, pédagogiques, juridiques et techniques sont le
 Le code est sous [AGPL-3.0-only](LICENSE). Les contenus originaux éligibles sont sous [CC BY-SA 4.0](LICENSE-CONTENT.md). Les documents tiers et l'identité du projet ne sont pas couverts automatiquement.
 
 Découvrir. Comprendre. Transmettre.
+
+## Premiers contenus
+[Les essentiels du Congo](countries/CG/essentiels/README.md) et [bibliothèque constitutionnelle](countries/CG/constitutions/README.md).
