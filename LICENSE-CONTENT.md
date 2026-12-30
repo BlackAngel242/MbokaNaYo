@@ -1,0 +1,2 @@
+# Licence des contenus originaux
+Les contenus pédagogiques originaux dont le projet détient les droits sont proposés sous CC BY-SA 4.0 : https://creativecommons.org/licenses/by-sa/4.0/legalcode.fr . Les sources tierces, logos et marques sont exclus. Attribution : auteurs identifiés et MbokaNaYo.
