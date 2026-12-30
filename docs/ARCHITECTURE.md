@@ -22,3 +22,7 @@ Flux : sources → fiches brouillon → revue → publication → quiz/recherche
 Le noyau ne contient pas de données propres au Congo. Les contenus portent un identifiant pays ISO 3166-1 alpha-2 (CG pour la République du Congo). Ne pas activer d'autre pays avant validation du pilote.
 
 Choix d'hébergement, base et framework : ouverts. Évaluer coûts, accessibilité, sécurité, portabilité et fonctionnement sur réseau lent. Référence web : https://developer.chrome.com/docs/modern-web-guidance .
+
+
+## Extension communautaire
+Modules logiques contributions, votes, discussions, moderation et telegram_adapter. Identité OAuth à étudier ; séparation identifiants privés/publics, permissions serveur, unicité des votes, anti-abus, journal et droits. Import Telegram volontaire, provenance et déduplication, stockage contrôlé, aucun accès direct du bot à la publication. Panel minimal avant ouverture. Réutilisation EngageTrack à auditer ; aucun choix de pile arrêté.

@@ -1,0 +1,3 @@
+# 0001 : Orientation participative
+Date : 2026-12-30. Statut : orientation demandée par le porteur, détails à arbitrer.
+La PWA devient un espace de contribution et de consultation. Telegram remplace WhatsApp comme espace complémentaire de discussion, sans dépendance obligatoire. Votes de priorité, articles, corrections, preuves et commentaires identifiés. Modération minimale nécessaire avant ouverture. Le pilote de 30 fiches reste proposé ; public concours à tester. Les fournisseurs OAuth, architecture, budget, séquencement et modalités de bot restent à vérifier. Voir PRD et docs/COMMUNITY.md.

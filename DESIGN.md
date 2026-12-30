@@ -23,3 +23,7 @@ Exploration en cours. Aucun rendu final ni test validé à ce stade.
 
 ## Maintenance
 Ce fichier est la référence évolutive des décisions de design. Après revue, y consigner les tokens retenus, composants, exemples, preuves et décisions rejetées. Mettre à jour avec toute modification visuelle significative. Pas de tirets cadratins dans les textes originaux.
+
+
+## Parcours contributifs
+Concevoir bouton Contribuer, propositions et votes, articles, corrections, documents, commentaires, connexion Google/Facebook, profils publics, signalements, états de modération et liens Telegram facultatifs. Lecture libre. Distinguer popularité et validation documentaire. Impeccable dès cadrage, Fixit pour contre-expertise et corrections ; lire les skills avant usage. Aucun audit déclaré acquis.

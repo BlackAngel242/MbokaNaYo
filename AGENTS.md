@@ -17,3 +17,6 @@ Mettre à jour STATUS.md et les documents réellement affectés. Enregistrer les
 Proscrire les tirets cadratins et demi-cadratins dans les textes originaux, sans modifier les sources ni licences. Priorité aux fiches grand public factuelles, hors controverses politiques.
 
 Lire DESIGN.md avant toute intervention UI. Ne pas figer les couleurs avant revue et respecter le viewport de référence.
+
+
+Consulter docs/COMMUNITY.md et docs/COLLABORATION.md. Utiliser Impeccable dès le cadrage et Fixit, PRD Table Ronde du référentiel https://github.com/BlackAngel242/skill-market après lecture de leurs instructions. Ne pas prétendre à une exécution non réalisée. Mobbin et Magic Patterns pour références et prototype. Respecter arbitrage humain et preuve de lecture.

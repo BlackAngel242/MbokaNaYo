@@ -37,3 +37,7 @@ Découvrir. Comprendre. Transmettre.
 [Les essentiels du Congo](countries/CG/essentiels/README.md) et [bibliothèque constitutionnelle](countries/CG/constitutions/README.md).
 
 [Design et direction artistique](DESIGN.md)
+
+
+## Participation
+La PWA est la référence documentaire ; Telegram est un atelier facultatif. Voir [modèle communautaire](docs/COMMUNITY.md) et [protocole de collaboration](docs/COLLABORATION.md).
