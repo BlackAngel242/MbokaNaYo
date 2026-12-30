@@ -1,0 +1,2 @@
+# Instructions aux agents IA
+Lire README, VISION, CHARTE, PRD et ROADMAP avant intervention. Ne jamais inventer de source, citation ou disposition juridique. Vérifier les textes primaires, dates et vigueur ; signaler incertitudes et contradictions. Ne jamais publier automatiquement les brouillons. Respecter les licences et la confidentialité. Suivre Modern Web Guidance, tester mobile et hors ligne, documenter les changements, privilégier les livraisons groupées et réversibles. Ne pas modifier la gouvernance ni engager de dépenses sans accord.
