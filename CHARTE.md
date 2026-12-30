@@ -1,0 +1,2 @@
+# Charte éditoriale
+Neutralité politique, pluralité des sources, vérification humaine, correction transparente. Distinguer faits, traditions orales et interprétations. Vérifier date, article, modifications et abrogations des textes. Respecter droits d'auteur et données personnelles. Ne pas publier de contenu généré sans contrôle.
